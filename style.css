@@ -1,0 +1,92 @@
+body{
+    background-color:#222;
+    color:white;
+    font-family: 'Cairo', sans-serif;
+}
+.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.01s ease;
+}
+.visible {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.01s ease;
+}
+.surah-btn:hover {
+      color:gold;
+      background:black;
+      border:2px solid black;
+      width:200px;
+      height:350px;
+      background: linear-gradient(135deg, #228B22, #32CD32);
+      box-shadow: 0 0 25px rgba(255, 21=5, 0, 0.8);
+      transform: scale(1.05);
+    }
+.surah-btn {
+      position:center;
+      background:black;
+      color:#ffd700;
+      border: 2px solid white;
+      text-shadow:0px 0px 0px 10px white;
+      width:310px;
+      height:100px;
+      padding:2px;
+      margin:2px;
+      border-radius:20px 0px 20px 0px;
+      cursor:pointer;
+      text-size:30vh;
+      transition:1s;
+      text-align: center;
+      font-family: Cairo;
+    }
+
+.back-btn{
+    width:150px;
+    height:40px;
+    background: #000;
+      color: #fff;
+      border: 2px solid white;
+      letter-spacing: 2px;
+      border-radius:20px;
+      font-family:Cairo;
+      }
+.back-btn:hover {
+      border-color: gold#ffd700;
+      color: #ffd700;
+      transform: scale(1.05);
+    }
+btn:empty {
+  display: none;
+}
+#h{
+      color:gold;
+      text-shadow:0 0 0 10px orange;
+      }
+#rob{
+    color:blue;
+    width:20px;
+    position:center;
+    text-align:center;
+    text-shadow:0 0 0 10px white;
+    .credit {
+  text-align: center;
+  color: blue;
+}
+.credit2 {
+  display: block;         
+  text-align: center;      
+  color: blue;
+  margin: 5px 0;          
+}
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('/data/user/0/org.smartide.code/files/home/projects/Al-Quran/Cairo-Bold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+.header {
+  display: flex;
+  justify-content: center;
+}
